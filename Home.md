@@ -15,11 +15,8 @@ Steps to create a pura java8 application:
 4. Use the Maven Local repository to run your Java SE Maven application:
    - mvn exec:java -Dexec.mainClass="stami.ray.ariba.App"
 
-5. Execute the JAR file with following commands:
-   - cd target
-   - java -jar CircuitBreakerJava-1.0-SNAPSHOT.jar 
-
 Official link which I have used: https://www.oracle.com/webfolder/technetwork/tutorials/obe/java/Maven_SE/Maven.html#overview
 
 
-#CircuitBreaker with springboot resilience4j
+# #CircuitBreaker with springboot resilience4j
+  1. mvn spring-boot:run
