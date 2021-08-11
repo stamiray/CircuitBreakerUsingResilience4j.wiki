@@ -1,6 +1,4 @@
-Welcome to the SpringBootResilience4jDemo wiki!
-
-# JavaResilience4jDemo
+# Circuit Breaker with java resilience4j
 Implementing circuitBreaker pattern
 
 
@@ -23,3 +21,5 @@ Steps to create a pura java8 application:
 
 Official link which I have used: https://www.oracle.com/webfolder/technetwork/tutorials/obe/java/Maven_SE/Maven.html#overview
 
+
+#CircuitBreaker with springboot resilience4j
