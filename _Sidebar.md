@@ -1,2 +1,0 @@
-Java Implementation
-Spring Boot Implemenation
